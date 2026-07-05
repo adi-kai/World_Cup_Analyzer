@@ -39,5 +39,5 @@ at the top of `model.py`.
   knockouts, run the whole thing 10,000 times to get championship odds.
 - **Better calibration**: split into train/test by date and check Brier
   score / log-loss on held-out World Cups (2018, 2022) before trusting it.
-- **More features**: squad market value (Transfermarkt), recent-form streaks,
+- **More features**: squad market value (Transfermarkt, Kalshi, Polymarket, etc.), recent-form streaks,
   key player injuries — add as extra columns to the Poisson regression.
